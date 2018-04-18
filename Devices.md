@@ -13,6 +13,6 @@ Wi-fi is now a ubiquitous technology powering a revolution for the internet-of-t
 
 ![](https://z-wavealliance.org/wp-content/uploads/2017/06/Z-Wave_Plus_Badge_RGB_1000x810px_v3.1-150x122.png)
 
-Z-Wave a low power communication technology that operates on sub-gigahertz radio frequencies (licensed for 908.2MHz) in North America. This is a huge advantage over similar wi-fi devices since because the standard is virtually impervious to the effects of signal crowding by the multitude of gadgets that use the 2.4GHz radio band. The drawback is that Z-Wave does not support a more sophisticated communication system than an ad-hoc mesh network. This is still perfectly suitable for devices that only need to communicate state or state changes.
+Z-Wave a low power communication technology that operates on sub-gigahertz radio frequencies (licensed for 908.2MHz) in North America. This is a huge advantage over similar wi-fi devices because the standard is virtually impervious to the effects of signal crowding by the multitude of gadgets that use the 2.4GHz radio band. The drawback is that Z-Wave does not support a more sophisticated communication system than an ad-hoc mesh network. This is still perfectly suitable for devices that only need to communicate state or state changes.
 
 
