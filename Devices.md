@@ -1,0 +1,2 @@
+# Devices
+For the purposes of the ISR lane, the safe house is intended to resemble a setup that an insurgent cell may employ. This consists of affordable devices widely available on the consumer market.
