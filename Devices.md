@@ -9,7 +9,7 @@ To begin, I will discuss communication protocols used by devices in our system. 
 
 Wi-fi is now a ubiquitous technology powering a revolution for the internet-of-things. The technology communicates on either the 2.8GHz ultra high frequency band or the 5.8 GHz super high frequency band of the radio spectrum. It is used to wirelessly communicate on a LAN.
 
-##Z-Wave Plus
+## Z-Wave Plus
 
 ![](https://z-wavealliance.org/wp-content/uploads/2017/06/Z-Wave_Plus_Badge_RGB_1000x810px_v3.1-150x122.png)
 
