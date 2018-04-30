@@ -1,4 +1,4 @@
-For the purposes of the ISR lane, the safe house is intended to consist of affordable devices widely available on the consumer market. I'll divide the devices into two groups: security devices and smart devices. Wrapping up will be some considerations to keep in mind when choosing other devices for the safe house.
+From the perspective of the ISR lane, the safe house is intended to consist of affordable devices widely available on the consumer market. I'll divide the devices into two groups: security devices and smart devices. Wrapping up will be some considerations to keep in mind when choosing other devices for the safe house.
 
 # Security Devices
 ## Vstarcam C7837WIP Wireless IP Camera
