@@ -16,8 +16,11 @@ Wi-fi is now a ubiquitous technology, and the most common standard used for IoT 
 Bluetooth is another common technology providing wireless communication between devices. Bluetooth is based off the IEEE and branding is handled by the Bluetooth Special Interest Group. It's designed to be a low-powered method of establishing Personal Area Networks over short distances. There are 4 classes of Bluetooth devices:
 
 * Class 1: Class 1 devices have a effective range of up to 100 meters with a power level of 20 dBm. Generally, these are used for industrial applications.
+
 * Class 2: Class 2 devices have a maximum effective range of 10 meters with a 4 dBm power level. Most consumer mobile devices, and all Bluetooth devices in the safe house, are class 2.
+
 * Class 3: Class 3 devices have a range of up to 1 meter, with a power level of roughly 1 dBm.
+
 * Class 4: Class 3 devices have a range of up to half a meter, with a power level of roughly .5 dBm.
 
 ## Z-Wave Plus
