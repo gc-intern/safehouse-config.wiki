@@ -1,4 +1,3 @@
-# Communication Protocols and Technology
 These are the communication technologies used by the devices in the safe house.
 
 ## Wi-fi
