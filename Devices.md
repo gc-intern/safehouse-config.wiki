@@ -1,6 +1,6 @@
 For the purposes of the ISR lane, the safe house is intended to consist of affordable devices widely available on the consumer market.
 
-To begin, I will discuss communication protocols used by devices in our system. I will then categorize the devices into two groups: security devices and smart devices.
+To begin, I will discuss communication protocols used by devices in our system. I will then categorize the safe house devices into two groups: security devices and smart devices. Wrapping up will be some considerations to keep in mind when choosing other devices for the safe house.
 
 # Communication Protocols and Technology
 ## Wi-fi
@@ -23,12 +23,22 @@ Bluetooth is another common technology providing wireless communication between 
 
 * Class 4: Class 3 devices have a range of up to half a meter, with a power level of roughly .5 dBm.
 
+Bluetooth uses the  2.4 to 2.485 GHz broadcast range.
+
 ## Z-Wave Plus
 
 ![](https://z-wavealliance.org/wp-content/uploads/2017/06/Z-Wave_Plus_Badge_RGB_1000x810px_v3.1-150x122.png)
 
-Z-Wave a low power communication technology that operates on sub-gigahertz radio frequencies (licensed for 908.2MHz in the U.S.) This offers an advantage over similar wi-fi devices because the standard is virtually impervious to the effects of signal crowding by an excess of gadgets using the 2.4GHz radio band. The drawback is that Z-Wave does not support a more sophisticated communication system than an ad-hoc mesh network. This is still perfectly suitable for devices that only need to communicate state or state changes.
+Z-Wave is a low power communication technology that operates on sub-gigahertz radio frequencies (licensed for 908.2MHz in the U.S.) This offers an advantage over similar wi-fi devices because the standard is impervious to the effects of signal crowding by an excess of gadgets using the 2.4GHz radio band. The drawback is that Z-Wave does not support a more sophisticated communication system than an ad-hoc mesh network. This is still perfectly suitable for devices that only need to communicate state or state changes.
 
+# Security Devices
+## Vstarcam C7837WIP Wireless IP Camera
+![](http://www.eye4.so/FAQ/wp-content/uploads/2016/10/c37a.jpg)
 
+This wireless camera records at 720p and supports ONVIF 2.0 and RTSP streaming protocols. Although the device is plug an play ready for immediate use with Vstarcam's proprietary cloud services, finding the device on your network may be a little tedious, especially if you have several devices connected. I recommend using Vstarcam's device location app. The app has a Windows and MacOS version, but it runs hassle-free on a VM with a Linux host:
 
+* **Windows:** http://download2.eye4.cn/download2/application/app-find-vstarcam.zip
+* **MacOS:** http://download2.eye4.cn/download2/application/app-Find-T-Mac.zip
+
+You can use the device's full network address to access it's GUI and video streams.
 
