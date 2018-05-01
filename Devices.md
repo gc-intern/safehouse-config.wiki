@@ -14,4 +14,7 @@ You can use the device's full network address to access it's GUI and video strea
 ## Aeotec Z-Stick Gen5
 ![](https://i.imgur.com/olOKX1X.jpg)
 
-This is a Z-Wave Plus master controller configurable on PCs via USB. It uses free and open source software, Open Z-Wave, to create Z-Wave networks and interface with PCs. This is probably the most popular device of its type on the market, and compatible with nearly all home automation software.
+This is a Z-Wave Plus master controller configurable on PCs via USB. It uses free and open source software, Open Z-Wave, to establish a Z-Wave network. This is probably the most popular device of its type on the market, and compatible with nearly all home automation software.
+
+## Monoprice Z-Wave Plus PIR Motion Detector with Temperature Sensor
+![](https://i.imgur.com/NsFEGON.jpg)
