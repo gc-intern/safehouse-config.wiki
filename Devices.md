@@ -18,3 +18,12 @@ This is a Z-Wave Plus master controller configurable on PCs via USB. It uses fre
 
 ## Monoprice Z-Wave Plus PIR Motion Detector with Temperature Sensor
 ![](https://i.imgur.com/NsFEGON.jpg)
+This is a rebranded Vision ZP3102 licensed from Vision Security. It has a passive infrared motion sensor, a temperature sensor, and a tamper sensor. It communicates with AES encryption. It is entirely wireless, and can run for 3 years off of a CR123A battery.
+
+## Monoprice Z-Wave Plus PIR Multi Sensor
+![](https://i.imgur.com/mdYn8ej.jpg)
+This is a rebranded Vision ZP3111 licensed from Vision Security. It is a 4-in-1 sensor with passive infrared motion, temperature, humidity, and light capabilities. It communicates with AES encryption and is entirely wireless. It takes 2 AAA batteries.
+
+## August Smart Lock 3rd Gen
+![](https://s3.amazonaws.com/shopify-custom-fields/august-home.myshopify.com/fields/products/product_features_main_image/10826880195/August%20Smart%20Lock.jpg)
+
