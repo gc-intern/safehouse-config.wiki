@@ -37,4 +37,27 @@ The August Smart Lock uses Bluetooth technology to wirelessly secure a door. It 
 This is a Wi-Fi bridge for August devices to extend their connectivity through the Internet. The functionality of locks registered with the August connect is accessed through the August app. The August Connect is also compatible with Amazon Alexa and Google Home.
 
 # Smart Home Devices
-## 
+## TanTan Smart Plug
+![]()
+
+This is a Wi-Fi accessible electrical smart plug accessible via the Smart Life app for iOS and Android. Can activate or shut off power to connected appliances remotely, and is compatible with Google Home and Amazon Alexa.
+
+## Smart Wi-Fi Plug
+![]()
+
+A brandless Wi-Fi plug that is almost identical to the TanTan. Access is provided by the Smart Life app, is compatible with Google Home and Alexa.
+
+## Element Classic by Sengled
+![]() 
+
+This is a multi-colored Wi-Fi enabled light bulb. Like the previous two devices, access is provided by the Smart Life application, and is compatible with Google Home and Amazon Alexa. 
+
+## Amazon Echo Dot
+![]()
+
+The Echo Dot uses Amazon Alexa to provide voice functionality to a variety of smart home devices. This is supported usually by linking accounts from different services with an Amazon account. It is a wireless device and requires a wireless access point and a mobile phone for initial setup.
+
+## Google Home Mini
+![]()
+
+The Google Home Mini is a product competing with Amazon's Echo. It provides similar features as the Echo.It is a wireless device and requires a wireless access point and a mobile phone for initial setup.
