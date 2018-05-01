@@ -12,6 +12,6 @@ This wireless camera records at 720p and supports ONVIF 2.0 and RTSP streaming p
 You can use the device's full network address to access it's GUI and video streams.
 
 ## Aeotec Z-Stick Gen5
-![](https://images-na.ssl-images-amazon.com/images/I/61CKzGqUp2L._SL1500_.jpg =500X483)
+![](https://i.imgur.com/olOKX1X.jpg)
 
-This is a configurable Z-Wave Plus master controller configurable on PCs via USB. It uses free and open source software, Open Z-Wave, to create Z-Wave networks and interface with PCs. This is probably the most popular device of its type on the market, and compatible with nearly all home automation software.
+This is a Z-Wave Plus master controller configurable on PCs via USB. It uses free and open source software, Open Z-Wave, to create Z-Wave networks and interface with PCs. This is probably the most popular device of its type on the market, and compatible with nearly all home automation software.
