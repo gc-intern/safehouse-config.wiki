@@ -32,7 +32,7 @@ This is a rebranded Vision ZP3111 licensed from Vision Security. It is a 4-in-1 
 The August Smart Lock uses Bluetooth technology to wirelessly secure a door. It can be retrofitted to any door using a standard single cylinder deadbolt. The locking mechanism can be operated manually with a key or via the August app available on iOS and Android. It runs off of 2 AA batteries and includes a door sensor.
 
 ## August Connect
-![](https://mobileimages.lowes.com/product/converted/853984/853984006052.jpg)
+![](https://i.imgur.com/ejJB1LB.jpg)
 
 This is a Wi-Fi bridge for August devices to extend their connectivity through the Internet. The functionality of locks registered with the August connect is accessed through the August app. The August Connect is also compatible with Amazon Alexa and Google Home.
 
