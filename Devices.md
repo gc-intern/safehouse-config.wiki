@@ -24,7 +24,7 @@ This is a rebranded Vision ZP3102 licensed from Vision Security. It has a passiv
 ## Monoprice Z-Wave Plus PIR Multi Sensor
 ![](https://i.imgur.com/mdYn8ej.jpg)
 
-This is a rebranded Vision ZP3111 licensed from Vision Security. It is a 4-in-1 sensor with passive infrared motion, temperature, humidity, and light capabilities. It communicates with AES encryption and is entirely wireless. It takes 2 AAA batteries.
+This is a rebranded Vision ZP3111 licensed from Vision Security. It is a 4-in-1 sensor with passive infrared motion, temperature, humidity, and light detection capabilities. It communicates with AES encryption and is entirely wireless. It takes 2 AAA batteries.
 
 ## August Smart Lock 3rd Gen
 ![](https://s3.amazonaws.com/shopify-custom-fields/august-home.myshopify.com/fields/products/product_features_main_image/10826880195/August%20Smart%20Lock.jpg)
