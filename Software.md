@@ -5,7 +5,7 @@ Domoticz is a free and open source home automation manager available on Windows,
 For a partial list of devices compatible with Domoticz, please refer to the Domoticz wiki here:
 * https://www.domoticz.com/wiki/Hardware
 
-Apart from its documentation, Domoticz is supported by an active community of users and makers, providing an additional source of troubleshooting assistance as well as feature extensions using user-contributed scripts.
+Apart from its documentation, Domoticz is supported by an active community of users and makers: providing an additional source of troubleshooting assistance as well as feature extensions with user-contributed scripts.
 * **Download:** http://www.domoticz.com/downloads/
 * **Documentation:** https://www.domoticz.com/wiki/Main_Page
 
