@@ -38,26 +38,26 @@ This is a Wi-Fi bridge for August devices to extend their connectivity through t
 
 # Smart Home Devices
 ## TanTan Smart Plug
-![]()
+![](https://images-na.ssl-images-amazon.com/images/I/51w4yXJCnnL._SX425_.jpg)
 
 This is a Wi-Fi accessible electrical smart plug accessible via the Smart Life app for iOS and Android. Can activate or shut off power to connected appliances remotely, and is compatible with Google Home and Amazon Alexa.
 
 ## Smart Wi-Fi Plug
-![]()
+![](https://i.imgur.com/a3B9vHp.jpg)
 
 A brandless Wi-Fi plug that is almost identical to the TanTan. Access is provided by the Smart Life app, is compatible with Google Home and Alexa.
 
 ## Element Classic by Sengled
-![]() 
+![](https://www.topbulb.com/media/catalog/product/cache/1/image/300x/9df78eab33525d08d6e5fb8d27136e95/s/e/sengled-element_plus_bulb_isoated_grande.png) 
 
 This is a multi-colored Wi-Fi enabled light bulb. Like the previous two devices, access is provided by the Smart Life application, and is compatible with Google Home and Amazon Alexa. 
 
 ## Amazon Echo Dot
-![]()
+![](https://images-na.ssl-images-amazon.com/images/I/41iz5Tw82IL._SY300_QL70_.jpg)
 
 The Echo Dot uses Amazon Alexa to provide voice functionality to a variety of smart home devices. This is supported usually by linking accounts from different services with an Amazon account. It is a wireless device and requires a wireless access point and a mobile phone for initial setup.
 
 ## Google Home Mini
-![]()
+![](https://www.shop.bt.com/images/product/uni2/DigitalContent/d5/D50F_E9EBA466-29FD-4604-A87A-AF18A7D75BAE_large.jpg)
 
 The Google Home Mini is a product competing with Amazon's Echo. It provides similar features as the Echo.It is a wireless device and requires a wireless access point and a mobile phone for initial setup.
