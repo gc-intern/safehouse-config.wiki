@@ -76,7 +76,7 @@ Pop!OS is a Linux distribution by System76 based off of Ubuntu.
 7. Click **Select image** and navigate to the Ubuntu image download location. Click **Select drive** and choose your USB storage device. Click **Flash!** and follow the on-screen prompts to create your bootable Ubuntu installation drive.
 
 ***
-### Install PopOS!. 
+### Install PopOS! 
 **This process will erase the storage contents of the host computer.** You must have at least 25GB of storage space.
 
 With your formatted Pop!OS installation drive still inserted:
@@ -87,6 +87,20 @@ With your formatted Pop!OS installation drive still inserted:
 3. Follow the on-screen prompts to select the appropriate installation options for your computer. The Pop!OS installation will guide you through the process, typically 10 minutes.
 
 
+***
+## Update
+Once you have either Ubuntu or Pop!OS installed, it's a good idea to install updates.
+1. Click **Activities** in the upper left corner.
+2. In the pop-in dashboard, choose **Terminal**.
+3. Enter the following commands:
+
+`sudo apt-get install update`
+
+`sudo apt-get install upgrade`
+
+
 ## Docker
+Docker is virtualization software used to rapidly deploy applications. For the purposes of replicating our safe house configuration, you will need to install Docker. The process is the same whether you install Ubuntu or PopOS!.
+
 
 ## Dependencies
